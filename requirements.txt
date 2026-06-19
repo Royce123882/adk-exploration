@@ -1,0 +1,5 @@
+google-adk
+
+# Phase 2: Vertex AI RAG Engine retrieval + Firestore tickets.
+google-cloud-aiplatform
+google-cloud-firestore
